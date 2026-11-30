@@ -66,7 +66,7 @@ public class Empleado {
         this.fechaDeContratacion = fechaDeContratacion;
     }
 
-    public Empleado() {
+    public Empleado(String nombre, String apellidos, LocalDate fechaDeContratacion, String dni, double salario, String puesto) {
         this.nombre = nombre;
         Apellidos = apellidos;
         this.fechaDeContratacion = fechaDeContratacion;
@@ -81,14 +81,14 @@ public class Empleado {
 
     @Override
     public String toString() {
-        return "Empleado{" +
-                "nombre='" + nombre + '\'' +
-                ", Apellidos='" + Apellidos + '\'' +
-                ", fechaDeContratacion=" + fechaDeContratacion +
-                ", dni='" + dni + '\'' +
-                ", salario=" + salario +
-                ", puesto='" + puesto + '\'' +
-                '}';
+        return
+                 nombre  + " " +
+                 Apellidos  + " " +
+                 fechaDeContratacion + " " +
+                 dni + " " +
+                 salario + " " +
+                 puesto
+                 ;
     }
 
     public void calcularAntiguedad(){

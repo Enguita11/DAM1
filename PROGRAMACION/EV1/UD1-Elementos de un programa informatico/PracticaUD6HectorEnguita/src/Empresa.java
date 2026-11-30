@@ -21,6 +21,10 @@ public class Empresa {
         }
     }
 
+    public void setEmpleados(ArrayList<Empleado> empleados) {
+        this.empleados = empleados;
+    }
+
     public double salarioPromedio(){
         double suma = 0;
         for (Empleado e : empleados){
@@ -43,11 +47,13 @@ public class Empresa {
         for (Empleado e : empleados){
             if (e.getNombre().equalsIgnoreCase(buscar)){
                 encontrado = true;
-                System.out.println(e);
+                System.out.println(e.toString());
             }
         }
         if (!encontrado){
             System.out.println("No está");
+        } else {
+            System.out.println("Esta");
         }
     }
 }
