@@ -47,7 +47,7 @@ public class Challenge {
 
     public static String formatoTitulo(String nombreTorneo) {
         nombreTorneo = nombreTorneo.trim();
-        String[] nombreTorneoSplit = nombreTorneo.split(" ");
+        String[] nombreTorneoSplit = nombreTorneo.split("\\s+");
         StringBuilder resultado = new StringBuilder();
         for (String s : nombreTorneoSplit) {
             if (!s.isEmpty()) {

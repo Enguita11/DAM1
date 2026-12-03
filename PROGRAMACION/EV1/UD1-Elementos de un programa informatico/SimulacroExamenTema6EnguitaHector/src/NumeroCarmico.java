@@ -3,25 +3,19 @@ import java.util.Scanner;
 public class NumeroCarmico {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("inicio: ");
+        System.out.println("Inicio: ");
         int inicio = sc.nextInt();
-        System.out.println("fin: ");
+        System.out.println("Final: ");
         int fin = sc.nextInt();
-        if (inicio <= 0 || fin <= 0 || inicio > fin) {
-            System.out.println("Error: ambos números deben ser positivos y el inicio menor o igual que el fin.");
-            sc.close();
-            return;
-        }
-        int contador = 0;
+
+        int cont = 0;
+
         for (int i = inicio; i <= fin; i++) {
             if (esCarmico(i)) {
                 System.out.print(i + " ");
-                contador++;
+                cont++;
             }
         }
-        System.out.println();
-        System.out.print("Numero de carmicos enconctrados: " + contador);
-        sc.close();
     }
 
     public static boolean esCarmico(int n) {
